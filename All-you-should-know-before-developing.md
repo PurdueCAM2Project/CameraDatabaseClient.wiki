@@ -1,5 +1,3 @@
-# All you should know before developing CAM2 Camera Database Python Client
-
 If you are not redirected to this page from the [API training materials](https://github.com/PurdueCAM2Project/CameraDatabaseAPI/wiki/Training-Data), you should go through the materials there and get yourself familiarized with the API first. This project is a simple Python wrapper for our CAM2 Camera Database API; we **should not reproduce data processing logic** that is already in API routes. 
 
 ## Python Client Developing and Testing
